@@ -119,3 +119,4 @@ This project is [MIT licensed](LICENSE).
   <i>Backend developed and maintained by <a href="https://github.com/ankitsm08">Ankit</a></i><br>
   <i>Frontend developed and maintained by <a href="https://github.com/SamimNaser">Samim</a></i>
 </div>
+
